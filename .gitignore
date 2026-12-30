@@ -29,3 +29,7 @@ Thumbs.db
 *.tmp
 .cache/
 .memvault-tmp/
+
+.obsidian
+# 私人 Obsidian 记忆库，不入库（本地保留，不提交）
+vault/
