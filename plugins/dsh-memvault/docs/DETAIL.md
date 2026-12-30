@@ -1,1 +1,1 @@
-![Memory plugin skeleton](preview.svg)
+![Memvault memory plugin](preview.svg)

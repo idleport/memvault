@@ -1,1 +1,1 @@
-![记忆插件骨架](preview.zh.svg)
+![Memvault 记忆插件](preview.zh.svg)

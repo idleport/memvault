@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "记忆插件骨架",
-    "description": "一个最小化的 DSH 插件骨架，用于验证插件加载链路，并暴露一个状态工具。它注册一个工具（memory_status），在侧边栏底部添加一个可打开本插件页面的入口，但不存储也不注入任何内容。启用它可在构建真正的记忆功能前，确认插件能加载、可被调用。",
+    "title": "Memvault",
+    "description": "以 memvault 产品命名的 DSH 记忆插件。在左侧栏提供常驻「记忆」入口，点击展示本插件页面；暴露状态工具 memory_status，暂不存储或注入记忆内容。",
     "detail": "docs/DETAIL.zh.md"
   }
 }

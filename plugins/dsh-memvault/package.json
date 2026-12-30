@@ -2,20 +2,20 @@
   "name": "@local/dsh-memvault",
   "version": "0.1.0",
   "private": true,
-  "description": "DSH memory plugin skeleton: verifies the plugin load path with no features.",
+  "description": "DSH memvault memory plugin: verifies the plugin load path with no features yet.",
   "type": "module",
   "engines": {
     "dsh": "^0.4.0-rc.1"
   },
   "exports": {
     ".": "./index.js",
-    "./client": "./client.js",
+    "./client": "./client/client.js",
     "./locale/*.json": "./locale/*.json",
     "./icon": "./icon.svg"
   },
   "files": [
     "index.js",
-    "client.js",
+    "client/client.js",
     "cordis.patch.yml",
     "locale/*.json",
     "docs",
