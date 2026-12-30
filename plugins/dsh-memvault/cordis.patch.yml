@@ -1,0 +1,4 @@
+- insert:
+    - id: memvault
+      name: '@local/dsh-memvault'
+      config: {}

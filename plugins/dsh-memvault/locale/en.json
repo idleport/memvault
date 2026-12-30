@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Memory skeleton",
+    "description": "A minimal DSH plugin skeleton that verifies the plugin load path and exposes a status tool. It registers one tool (memory_status), adds a sidebar footer entry that opens this plugin's page, and stores or injects nothing. Enable it to confirm a plugin loads and is callable before real memory features are built.",
+    "detail": "docs/DETAIL.md"
+  }
+}
