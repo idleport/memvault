@@ -1,0 +1,17 @@
+{
+  "vaultDir": "vault",
+  "hotFile": "hot.md",
+  "hotCapacity": 9000,
+  "hotArchiveFile": "docs/hot-archive.md",
+  "search": {
+    "defaultLimit": 8,
+    "caseSensitive": false
+  },
+  "types": {
+    "decision": "decisions",
+    "pitfall": "pitfalls",
+    "convention": "conventions",
+    "doc": "docs",
+    "daily": "daily"
+  }
+}
