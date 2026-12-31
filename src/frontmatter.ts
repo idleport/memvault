@@ -29,7 +29,7 @@ export function parseFrontmatter(text: string): { fm: MemFrontmatter | null; bod
   const raw = m[1];
   const body = text.slice(m[0].length);
   const fm = parseYamlSimple(raw);
-  return { fm: fm as MemFrontmatter | null, body };
+  return { fm: fm as unknown as MemFrontmatter | null, body };
 }
 
 /**

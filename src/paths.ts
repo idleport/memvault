@@ -7,6 +7,9 @@ import path from 'node:path';
 import fs from 'node:fs';
 import { loadConfig, type MemvaultConfig } from './config.ts';
 
+/** 透出配置类型，供 cli.ts 从本模块导入。 */
+export type { MemvaultConfig } from './config.ts';
+
 /** 记忆类型 -> 目标子目录（来自配置）。 */
 export type TypeDirs = MemvaultConfig['types'];
 
