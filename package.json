@@ -8,11 +8,15 @@
   },
   "scripts": {
     "build": "tsc -p tsconfig.json",
+    "build:client": "node scripts/build-client.mjs",
     "start": "node dist/mem.js",
     "dev": "tsc -p tsconfig.json && node dist/mem.js"
   },
   "license": "MIT",
   "engines": {
     "node": ">=20.3"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
   }
 }
